@@ -14,7 +14,7 @@
     "Beirut, Lebanon": {
       "current_year": 2026,
       "hist_label": "2019\u20132025",
-      "latest_date": "27 Nov 2026",
+      "latest_date": "04 Dec 2026",
       "hist": [
         {
           "doy": 1,
@@ -3529,13 +3529,41 @@
         {
           "doy": 331,
           "roll7": 3.14
+        },
+        {
+          "doy": 332,
+          "roll7": 3.57
+        },
+        {
+          "doy": 333,
+          "roll7": 3.86
+        },
+        {
+          "doy": 334,
+          "roll7": 4.57
+        },
+        {
+          "doy": 335,
+          "roll7": 4.0
+        },
+        {
+          "doy": 336,
+          "roll7": 3.71
+        },
+        {
+          "doy": 337,
+          "roll7": 3.57
+        },
+        {
+          "doy": 338,
+          "roll7": 3.57
         }
       ]
     },
     "Mombasa, Kenya": {
       "current_year": 2026,
       "hist_label": "2019\u20132025",
-      "latest_date": "27 Nov 2026",
+      "latest_date": "04 Dec 2026",
       "hist": [
         {
           "doy": 1,
@@ -7050,13 +7078,41 @@
         {
           "doy": 331,
           "roll7": 4.43
+        },
+        {
+          "doy": 332,
+          "roll7": 4.86
+        },
+        {
+          "doy": 333,
+          "roll7": 4.86
+        },
+        {
+          "doy": 334,
+          "roll7": 3.86
+        },
+        {
+          "doy": 335,
+          "roll7": 4.57
+        },
+        {
+          "doy": 336,
+          "roll7": 4.86
+        },
+        {
+          "doy": 337,
+          "roll7": 4.43
+        },
+        {
+          "doy": 338,
+          "roll7": 4.0
         }
       ]
     },
     "Lamu, Kenya": {
       "current_year": 2026,
       "hist_label": "2019\u20132025",
-      "latest_date": "27 Nov 2026",
+      "latest_date": "04 Dec 2026",
       "hist": [
         {
           "doy": 1,
@@ -10571,13 +10627,41 @@
         {
           "doy": 331,
           "roll7": 0.71
+        },
+        {
+          "doy": 332,
+          "roll7": 0.71
+        },
+        {
+          "doy": 333,
+          "roll7": 0.86
+        },
+        {
+          "doy": 334,
+          "roll7": 0.86
+        },
+        {
+          "doy": 335,
+          "roll7": 1.0
+        },
+        {
+          "doy": 336,
+          "roll7": 1.0
+        },
+        {
+          "doy": 337,
+          "roll7": 0.86
+        },
+        {
+          "doy": 338,
+          "roll7": 0.71
         }
       ]
     },
     "Beira, Mozambique": {
       "current_year": 2026,
       "hist_label": "2019\u20132025",
-      "latest_date": "27 Nov 2026",
+      "latest_date": "04 Dec 2026",
       "hist": [
         {
           "doy": 1,
@@ -14092,13 +14176,41 @@
         {
           "doy": 331,
           "roll7": 1.86
+        },
+        {
+          "doy": 332,
+          "roll7": 1.86
+        },
+        {
+          "doy": 333,
+          "roll7": 1.43
+        },
+        {
+          "doy": 334,
+          "roll7": 1.86
+        },
+        {
+          "doy": 335,
+          "roll7": 2.29
+        },
+        {
+          "doy": 336,
+          "roll7": 1.86
+        },
+        {
+          "doy": 337,
+          "roll7": 1.86
+        },
+        {
+          "doy": 338,
+          "roll7": 1.57
         }
       ]
     },
     "Salalah, Oman": {
       "current_year": 2026,
       "hist_label": "2019\u20132025",
-      "latest_date": "27 Nov 2026",
+      "latest_date": "04 Dec 2026",
       "hist": [
         {
           "doy": 1,
@@ -17613,13 +17725,41 @@
         {
           "doy": 331,
           "roll7": 5.57
+        },
+        {
+          "doy": 332,
+          "roll7": 5.57
+        },
+        {
+          "doy": 333,
+          "roll7": 5.43
+        },
+        {
+          "doy": 334,
+          "roll7": 5.29
+        },
+        {
+          "doy": 335,
+          "roll7": 5.14
+        },
+        {
+          "doy": 336,
+          "roll7": 5.29
+        },
+        {
+          "doy": 337,
+          "roll7": 5.29
+        },
+        {
+          "doy": 338,
+          "roll7": 5.29
         }
       ]
     },
     "Djibouti, Djibouti": {
       "current_year": 2026,
       "hist_label": "2019\u20132025",
-      "latest_date": "27 Nov 2026",
+      "latest_date": "04 Dec 2026",
       "hist": [
         {
           "doy": 1,
@@ -21134,13 +21274,41 @@
         {
           "doy": 331,
           "roll7": 3.71
+        },
+        {
+          "doy": 332,
+          "roll7": 4.14
+        },
+        {
+          "doy": 333,
+          "roll7": 4.14
+        },
+        {
+          "doy": 334,
+          "roll7": 4.57
+        },
+        {
+          "doy": 335,
+          "roll7": 3.86
+        },
+        {
+          "doy": 336,
+          "roll7": 3.57
+        },
+        {
+          "doy": 337,
+          "roll7": 4.0
+        },
+        {
+          "doy": 338,
+          "roll7": 3.71
         }
       ]
     },
     "Port Sudan, Sudan": {
       "current_year": 2026,
       "hist_label": "2019\u20132025",
-      "latest_date": "27 Nov 2026",
+      "latest_date": "04 Dec 2026",
       "hist": [
         {
           "doy": 1,
@@ -24655,13 +24823,41 @@
         {
           "doy": 331,
           "roll7": 1.0
+        },
+        {
+          "doy": 332,
+          "roll7": 1.0
+        },
+        {
+          "doy": 333,
+          "roll7": 0.86
+        },
+        {
+          "doy": 334,
+          "roll7": 0.86
+        },
+        {
+          "doy": 335,
+          "roll7": 1.0
+        },
+        {
+          "doy": 336,
+          "roll7": 1.0
+        },
+        {
+          "doy": 337,
+          "roll7": 0.86
+        },
+        {
+          "doy": 338,
+          "roll7": 1.0
         }
       ]
     },
     "Mogadishu, Somalia": {
       "current_year": 2026,
       "hist_label": "2019\u20132025",
-      "latest_date": "27 Nov 2026",
+      "latest_date": "04 Dec 2026",
       "hist": [
         {
           "doy": 1,
@@ -28176,13 +28372,41 @@
         {
           "doy": 331,
           "roll7": 0.57
+        },
+        {
+          "doy": 332,
+          "roll7": 0.57
+        },
+        {
+          "doy": 333,
+          "roll7": 0.71
+        },
+        {
+          "doy": 334,
+          "roll7": 1.14
+        },
+        {
+          "doy": 335,
+          "roll7": 1.29
+        },
+        {
+          "doy": 336,
+          "roll7": 1.29
+        },
+        {
+          "doy": 337,
+          "roll7": 0.86
+        },
+        {
+          "doy": 338,
+          "roll7": 0.86
         }
       ]
     },
     "Yemen (all ports)": {
       "current_year": 2026,
       "hist_label": "2019\u20132025",
-      "latest_date": "27 Nov 2026",
+      "latest_date": "04 Dec 2026",
       "hist": [
         {
           "doy": 1,
@@ -31697,6 +31921,34 @@
         {
           "doy": 331,
           "roll7": 1.43
+        },
+        {
+          "doy": 332,
+          "roll7": 1.57
+        },
+        {
+          "doy": 333,
+          "roll7": 1.71
+        },
+        {
+          "doy": 334,
+          "roll7": 1.57
+        },
+        {
+          "doy": 335,
+          "roll7": 1.43
+        },
+        {
+          "doy": 336,
+          "roll7": 1.29
+        },
+        {
+          "doy": 337,
+          "roll7": 1.57
+        },
+        {
+          "doy": 338,
+          "roll7": 1.71
         }
       ]
     }
@@ -31708,7 +31960,7 @@
     "Strait of Hormuz": {
       "current_year": 2026,
       "hist_label": "2019\u20132025",
-      "latest_date": "29 Nov 2026",
+      "latest_date": "06 Dec 2026",
       "hist": [
         {
           "doy": 1,
@@ -33909,20 +34161,48 @@
       ],
       "current": [
         {
-          "doy": 331,
-          "roll7": 2.67
+          "doy": 338,
+          "roll7": 1.33
         },
         {
-          "doy": 330,
+          "doy": 337,
           "roll7": 2.5
         },
         {
-          "doy": 329,
+          "doy": 336,
           "roll7": 2.2
         },
         {
+          "doy": 335,
+          "roll7": 2.0
+        },
+        {
+          "doy": 334,
+          "roll7": 2.71
+        },
+        {
+          "doy": 333,
+          "roll7": 2.86
+        },
+        {
+          "doy": 332,
+          "roll7": 2.86
+        },
+        {
+          "doy": 331,
+          "roll7": 3.29
+        },
+        {
+          "doy": 330,
+          "roll7": 2.71
+        },
+        {
+          "doy": 329,
+          "roll7": 2.71
+        },
+        {
           "doy": 328,
-          "roll7": 1.83
+          "roll7": 2.57
         },
         {
           "doy": 327,
